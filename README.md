@@ -197,6 +197,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Kpdeb/leetcode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kpdeb/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kpdeb/leetcode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Kpdeb/leetcode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Kpdeb/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Kpdeb/leetcode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -313,6 +314,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Kpdeb/leetcode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Kpdeb/leetcode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Kpdeb/leetcode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/Kpdeb/leetcode/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/Kpdeb/leetcode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Kpdeb/leetcode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -525,6 +527,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0645-set-mismatch](https://github.com/Kpdeb/leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Kpdeb/leetcode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Kpdeb/leetcode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Kpdeb/leetcode/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Kpdeb/leetcode/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Kpdeb/leetcode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
@@ -541,6 +544,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2076-process-restricted-friend-requests](https://github.com/Kpdeb/leetcode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Kpdeb/leetcode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/Kpdeb/leetcode/tree/main/2976-minimum-cost-to-convert-string-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Kpdeb/leetcode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -845,6 +849,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Kpdeb/leetcode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -869,4 +874,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Kpdeb/leetcode/tree/main/0319-bulb-switcher/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kpdeb/leetcode/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
